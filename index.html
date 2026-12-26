@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Maruthi Enterprises | Catering, Shamiana & Event Rentals in Mylapore, Chennai</title>
+  <meta name="description" content="Trusted in Mylapore for 21+ years. Complete catering equipment, Arabian tents, traditional shamianas, event furniture, and wedding décor rentals across Chennai." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: '#FAF7F2',
+            ivoryDark: '#F2ECE1',
+            maroon: {
+              DEFAULT: '#6B1D2B',
+              dark: '#521420',
+              light: '#8A2B3C',
+              soft: '#F9EFF1'
+            },
+            gold: {
+              DEFAULT: '#C59B27',
+              dark: '#A37D19',
+              light: '#E3C56B',
+              soft: '#FBF6E6'
+            },
+            charcoal: {
+              DEFAULT: '#1F2421',
+              muted: '#525A55'
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            card: '0 8px 30px -12px rgba(107, 29, 43, 0.08)',
+            cardHover: '0 16px 40px -12px rgba(107, 29, 43, 0.14)',
+            goldGlow: '0 8px 24px -6px rgba(197, 155, 39, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle traditional geometric lattice background pattern */
+    .bg-heritage-pattern {
+      background-color: #FAF7F2;
+      background-image: radial-gradient(rgba(197, 155, 39, 0.14) 1px, transparent 1px),
+                        radial-gradient(rgba(107, 29, 43, 0.06) 1px, #FAF7F2 1px);
+      background-size: 28px 28px;
+      background-position: 0 0, 14px 14px;
+    }
+
+    /* Subtle gold arch border accent */
+    .arch-card {
+      border-radius: 1.25rem;
+    }
+
+    /* Drawer transition */
+    .drawer-panel {
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Toast animation */
+    @keyframes slideUpFade {
+      from {
+        opacity: 0;
+        transform: translate(-50%, 16px);
+      }
+      to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+      }
+    }
+    .toast-animate {
+      animation: slideUpFade 0.25s ease-out forwards;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D6C8B4;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C59B27;
+    }
+  </style>
+</head>
+
+<body class="bg-ivory text-charcoal font-sans antialiased selection:bg-maroon selection:text-white overflow-x-hidden">
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-gold/20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Logo & Name -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none">
+          <!-- Custom Gold & Maroon Monogram SVG -->
+          <div class="relative w-12 h-12 rounded-xl bg-maroon flex items-center justify-center shadow-md border border-gold/60 group-hover:scale-105 transition-transform">
+            <svg viewBox="0 0 48 48" class="w-10 h-10" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M8 38V20C8 11.1634 15.1634 4 24 4C32.8366 4 40 11.1634 40 20V38" stroke="#E3C56B" stroke-width="1.5" stroke-opacity="0.7"/>
+              <path d="M24 7L26.2 10.5L24 14L21.8 10.5L24 7Z" fill="#C59B27"/>
+              <text x="24" y="31" text-anchor="middle" fill="#FAF7F2" font-family="Playfair Display, serif" font-weight="700" font-size="16" letter-spacing="0.5">SM</text>
+            </svg>
+          </div>
+          <div>
+            <span class="block font-display text-lg sm:text-xl font-bold text-maroon leading-tight tracking-tight">
+              Sri Maruthi Enterprises
+            </span>
+            <span class="block text-xs font-medium text-charcoal-muted tracking-wide uppercase">
+              Mylapore, Chennai
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-charcoal">
+          <a href="#services" class="hover:text-maroon transition-colors py-2">Services</a>
+          <a href="#catalogue" class="hover:text-maroon transition-colors py-2">Rental Catalogue</a>
+          <a href="#occasions" class="hover:text-maroon transition-colors py-2">Occasions</a>
+          <a href="#why-us" class="hover:text-maroon transition-colors py-2">Why Us</a>
+          <a href="#contact" class="hover:text-maroon transition-colors py-2">Contact</a>
+        </nav>
+
+        <!-- Actions: Quote List Button & Mobile Menu Toggle -->
+        <div class="flex items-center gap-3">
+          <button
+            id="openQuoteDrawerBtn"
+            type="button"
+            class="inline-flex items-center gap-2.5 bg-maroon hover:bg-maroon-dark text-white px-4 py-2.5 rounded-xl text-sm font-semibold shadow-sm hover:shadow-md transition-all cursor-pointer"
+            aria-label="Open Quote List"
+          >
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01"/>
+            </svg>
+            <span class="hidden sm:inline">Quote List</span>
+            <span id="navQuoteBadge" class="inline-flex items-center justify-center min-w-[22px] h-[22px] px-1.5 rounded-full bg-gold text-charcoal text-xs font-bold">
+              0
+            </span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button
+            id="mobileMenuToggle"
+            type="button"
+            class="lg:hidden p-2.5 rounded-xl border border-gold/30 bg-white text-maroon hover:bg-maroon-soft transition-colors"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <svg id="hamburgerIcon" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="closeMenuIcon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Dropdown -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-gold/20 shadow-lg">
+      <div class="px-4 py-4 space-y-1">
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-maroon-soft hover:text-maroon">Services</a>
+        <a href="#catalogue" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-maroon-soft hover:text-maroon">Rental Catalogue</a>
+        <a href="#occasions" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-maroon-soft hover:text-maroon">Occasions</a>
+        <a href="#why-us" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-maroon-soft hover:text-maroon">Why Us</a>
+        <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-charcoal hover:bg-maroon-soft hover:text-maroon">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative bg-heritage-pattern pt-12 pb-16 lg:pt-20 lg:pb-24 overflow-hidden">
+      <!-- Decorative Corner Mandala SVG (Subtle) -->
+      <svg class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 text-gold/10" viewBox="0 0 200 200" fill="none">
+        <circle cx="100" cy="100" r="90" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4"/>
+        <circle cx="100" cy="100" r="68" stroke="currentColor" stroke-width="1"/>
+        <circle cx="100" cy="100" r="44" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+      </svg>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Hero Left Copy -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-soft border border-gold/40 text-maroon text-xs sm:text-sm font-semibold tracking-wide">
+              <span class="w-2 h-2 rounded-full bg-gold"></span>
+              Trusted in Mylapore for 21+ Years
+            </div>
+
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.35rem] font-bold text-charcoal leading-[1.14] tracking-tight">
+              Complete Catering, Shamiana &amp; Event Rentals in <span class="text-maroon">Chennai</span>
+            </h1>
+
+            <p class="text-base sm:text-lg text-charcoal-muted leading-relaxed max-w-2xl">
+              From grand Mylapore weddings and traditional Arabian tents to commercial catering setups, event furniture, and bespoke décor — delivered with punctual setup and takedown.
+            </p>
+
+            <!-- Primary CTAs -->
+            <div class="flex flex-col sm:flex-row gap-4 pt-2">
+              <a
+                href="#catalogue"
+                class="inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-dark text-white px-7 py-3.5 rounded-xl font-semibold text-base shadow-md hover:shadow-lg transition-all"
+              >
+                Browse Rental Catalogue
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </a>
+              <button
+                type="button"
+                onclick="openQuoteDrawer()"
+                class="inline-flex items-center justify-center gap-2 bg-white hover:bg-gold-soft text-maroon border-2 border-maroon/20 hover:border-gold px-7 py-3.5 rounded-xl font-semibold text-base transition-all cursor-pointer"
+              >
+                <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/>
+                </svg>
+                Build Instant Quote
+              </button>
+            </div>
+          </div>
+
+          <!-- Hero Right Bespoke Festive Arch & Tent Illustration Card -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-white rounded-3xl p-5 sm:p-6 shadow-card border border-gold/25">
+              <!-- Stylized SVG Visual: South Indian Wedding Shamiana & Arabian Tent -->
+              <div class="relative rounded-2xl overflow-hidden bg-gradient-to-b from-maroon via-[#581622] to-[#3B0E17] p-6 sm:p-8 text-ivory">
+                <svg viewBox="0 0 400 280" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Festive Shamiana and Event Setup Illustration">
+                  <!-- Soft Glow -->
+                  <circle cx="200" cy="110" r="95" fill="url(#warmGlow)" opacity="0.45"/>
+                  <!-- Traditional Ornamental Arch -->
+                  <path d="M40 250V135C40 65 110 26 200 26C290 26 360 65 360 135V250" stroke="#E3C56B" stroke-width="2" stroke-opacity="0.8"/>
+                  <path d="M56 250V140C56 80 120 44 200 44C280 44 344 80 344 140V250" stroke="#C59B27" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.65"/>
+
+                  <!-- Arabian Tent / Shamiana Canopy Roof -->
+                  <path d="M72 150 Q136 108 200 72 Q264 108 328 150 Z" fill="#FAF7F2" fill-opacity="0.12" stroke="#E3C56B" stroke-width="1.8"/>
+                  <!-- Canopy Scalloped Drapes -->
+                  <path d="M72 150 Q104 170 136 150 Q168 170 200 150 Q232 170 264 150 Q296 170 328 150" stroke="#E3C56B" stroke-width="2" fill="none"/>
+                  <!-- Top Finial -->
+                  <line x1="200" y1="54" x2="200" y2="72" stroke="#E3C56B" stroke-width="2"/>
+                  <circle cx="200" cy="52" r="4" fill="#E3C56B"/>
+
+                  <!-- Hanging Festive Lanterns -->
+                  <line x1="136" y1="150" x2="136" y2="178" stroke="#E3C56B" stroke-width="1.2"/>
+                  <ellipse cx="136" cy="186" rx="7" ry="10" fill="#E3C56B" fill-opacity="0.85"/>
+                  <line x1="264" y1="150" x2="264" y2="178" stroke="#E3C56B" stroke-width="1.2"/>
+                  <ellipse cx="264" cy="186" rx="7" ry="10" fill="#E3C56B" fill-opacity="0.85"/>
+                  <line x1="200" y1="150" x2="200" y2="188" stroke="#E3C56B" stroke-width="1.4"/>
+                  <ellipse cx="200" cy="198" rx="9" ry="13" fill="#C59B27"/>
+
+                  <!-- Pillars & Banquet Table Silhouette -->
+                  <line x1="88" y1="154" x2="88" y2="248" stroke="#E3C56B" stroke-width="2.5" stroke-opacity="0.8"/>
+                  <line x1="312" y1="154" x2="312" y2="248" stroke="#E3C56B" stroke-width="2.5" stroke-opacity="0.8"/>
+                  <rect x="130" y="222" width="140" height="26" rx="4" fill="#FAF7F2" fill-opacity="0.16" stroke="#E3C56B" stroke-width="1.5"/>
+                  <line x1="60" y1="248" x2="340" y2="248" stroke="#C59B27" stroke-width="2"/>
+
+                  <defs>
+                    <radialGradient id="warmGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(200 110) rotate(90) scale(95)">
+                      <stop stop-color="#E3C56B"/>
+                      <stop offset="1" stop-color="#6B1D2B" stop-opacity="0"/>
+                    </radialGradient>
+                  </defs>
+                </svg>
+
+                <div class="mt-4 flex items-center justify-between border-t border-gold/30 pt-4 text-xs sm:text-sm">
+                  <div>
+                    <p class="font-display text-gold-light font-semibold text-base">Near Mundakanni Amman Koil</p>
+                    <p class="text-ivory/80">PPV Koil Street, Mylapore</p>
+                  </div>
+                  <span class="px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light font-semibold">
+                    Open 9 AM
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Quick Highlight Stats Strip -->
+        <div class="mt-12 lg:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gold/20 shadow-card flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-maroon-soft text-maroon flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-charcoal text-sm sm:text-base">21+ Years</p>
+              <p class="text-xs text-charcoal-muted">Serving Chennai</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gold/20 shadow-card flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-charcoal text-sm sm:text-base">Full Setup</p>
+              <p class="text-xs text-charcoal-muted">&amp; Takedown</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gold/20 shadow-card flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-maroon-soft text-maroon flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-charcoal text-sm sm:text-base">Opens Daily</p>
+              <p class="text-xs text-charcoal-muted">From 9:00 AM</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-gold/20 shadow-card flex items-center gap-3.5">
+            <div class="w-10 h-10 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-display font-bold text-charcoal text-sm sm:text-base">Mylapore &amp;</p>
+              <p class="text-xs text-charcoal-muted">Greater Chennai</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CORE SERVICES SECTION ==================== -->
+    <section id="services" class="py-16 lg:py-24 bg-white border-y border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12 lg:mb-16">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">What We Offer</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-charcoal">
+            End-to-End Event &amp; Catering Infrastructure
+          </h2>
+          <p class="mt-3 text-charcoal-muted text-base">
+            Every essential you need to host a seamless wedding, family function, or corporate gathering — maintained to high hygiene and presentation standards.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <!-- Service 1: Shamiana & Arabian Tents -->
+          <article class="group bg-ivory rounded-2xl p-6 border border-gold/20 hover:border-gold hover:shadow-cardHover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 20h18M5 20l7-14 7 14M9 20l3-6 3 6"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-charcoal mb-2">Shamiana &amp; Arabian Tents</h3>
+            <p class="text-sm text-charcoal-muted leading-relaxed mb-4 flex-1">
+              Traditional Arabian tents, weather-ready outdoor canopies, coordinated drapes, plush cushions, and warm festive lighting setups.
+            </p>
+            <button type="button" onclick="jumpToCategory('Tents & Shamiana')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-maroon hover:text-gold-dark transition-colors cursor-pointer">
+              View Tent Rentals
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <!-- Service 2: Catering & Kitchen Equipment -->
+          <article class="group bg-ivory rounded-2xl p-6 border border-gold/20 hover:border-gold hover:shadow-cardHover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 10h16M6 10v8a2 2 0 002 2h8a2 2 0 002-2v-8M9 6V4h6v2"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-charcoal mb-2">Catering &amp; Kitchen Equipment</h3>
+            <p class="text-sm text-charcoal-muted leading-relaxed mb-4 flex-1">
+              Commercial kitchen appliances, crockery units, kitchen cabinets, serving trolleys, storage racks, buffet tables, and crisp linens.
+            </p>
+            <button type="button" onclick="jumpToCategory('Catering & Kitchen')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-maroon hover:text-gold-dark transition-colors cursor-pointer">
+              View Catering Gear
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <!-- Service 3: Furniture & Bar Rentals -->
+          <article class="group bg-ivory rounded-2xl p-6 border border-gold/20 hover:border-gold hover:shadow-cardHover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M7 12v8m10-8v8M6 12V7a2 2 0 012-2h8a2 2 0 012 2v5"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-charcoal mb-2">Furniture &amp; Bar Rentals</h3>
+            <p class="text-sm text-charcoal-muted leading-relaxed mb-4 flex-1">
+              Banquet seating, dining tables, complete bar sets, bar cabinets, bar chairs, high stools, and wine racks for receptions and parties.
+            </p>
+            <button type="button" onclick="jumpToCategory('Furniture & Bar')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-maroon hover:text-gold-dark transition-colors cursor-pointer">
+              View Furniture &amp; Bar
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </article>
+
+          <!-- Service 4: Event Décor & Installations -->
+          <article class="group bg-ivory rounded-2xl p-6 border border-gold/20 hover:border-gold hover:shadow-cardHover transition-all flex flex-col">
+            <div class="w-12 h-12 rounded-xl bg-maroon text-gold-light flex items-center justify-center mb-5 group-hover:scale-105 transition-transform">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.2l5-.7L12 3z"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-xl font-bold text-charcoal mb-2">Event Décor &amp; Installations</h3>
+            <p class="text-sm text-charcoal-muted leading-relaxed mb-4 flex-1">
+              Wedding floral backdrops, traditional aisle décor, table centrepieces, corporate branding setups, and custom birthday themes.
+            </p>
+            <button type="button" onclick="jumpToCategory('Event Décor')" class="inline-flex items-center gap-1.5 text-sm font-semibold text-maroon hover:text-gold-dark transition-colors cursor-pointer">
+              View Décor Setups
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+            </button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE RENTAL CATALOGUE & QUOTE BUILDER ==================== -->
+    <section id="catalogue" class="py-16 lg:py-24 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Interactive Quote Builder</span>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-charcoal">
+              Rental Catalogue
+            </h2>
+            <p class="mt-2 text-charcoal-muted max-w-xl">
+              Add items to your Quote List to estimate your rental requirements and generate an instant WhatsApp enquiry.
+            </p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative w-full md:w-80">
+            <svg class="w-5 h-5 text-charcoal-muted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"/>
+            </svg>
+            <input
+              id="catalogueSearch"
+              type="text"
+              placeholder="Search tents, crockery, bar..."
+              class="w-full pl-11 pr-4 py-3 rounded-xl bg-white border border-gold/30 focus:border-maroon focus:ring-2 focus:ring-maroon/15 outline-none text-sm transition-all"
+            />
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div id="categoryFilters" class="flex flex-wrap gap-2.5 mb-8" role="tablist" aria-label="Filter rental items by category">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Rental Items Grid -->
+        <div id="catalogueGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="catalogueEmpty" class="hidden text-center py-14 bg-white rounded-2xl border border-gold/20">
+          <p class="font-display text-xl font-semibold text-charcoal">No matching rental items found</p>
+          <p class="text-sm text-charcoal-muted mt-1">Try clearing your search or switching to "All" categories.</p>
+          <button type="button" onclick="resetCatalogueFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-maroon text-white text-sm font-semibold hover:bg-maroon-dark transition-colors cursor-pointer">
+            Reset Filters
+          </button>
+        </div>
+
+        <!-- Indicative Pricing Disclaimer -->
+        <div class="mt-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 bg-gold-soft/70 border border-gold/30 rounded-2xl p-4 sm:px-6">
+          <p class="text-xs sm:text-sm text-charcoal-muted leading-relaxed">
+            <strong class="text-maroon">Note:</strong> Prices shown are indicative starting rates per unit. Final quotes depend on event duration, quantity, and venue logistics.
+          </p>
+          <button
+            type="button"
+            onclick="openQuoteDrawer()"
+            class="shrink-0 inline-flex items-center gap-2 bg-maroon hover:bg-maroon-dark text-white px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+          >
+            Review Quote List
+            <span id="catalogueReviewCount" class="px-2 py-0.5 rounded-full bg-gold text-charcoal font-bold text-xs">0</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== OCCASIONS WE SERVE (TABBED SHOWCASE) ==================== -->
+    <section id="occasions" class="py-16 lg:py-24 bg-white border-y border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Curated Event Checklists</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-charcoal">
+            Occasions We Serve
+          </h2>
+          <p class="mt-3 text-charcoal-muted text-base">
+            Not sure what to rent? Pick your occasion to explore a recommended starter setup and add it to your quote in one click.
+          </p>
+        </div>
+
+        <!-- Occasion Tabs -->
+        <div id="occasionTabs" class="flex flex-wrap justify-center gap-2.5 mb-10">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Active Occasion Content Card -->
+        <div id="occasionContent" class="bg-ivory rounded-3xl border border-gold/25 p-6 sm:p-8 lg:p-10 shadow-card">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US & SERVICE AREAS ==================== -->
+    <section id="why-us" class="py-16 lg:py-24 bg-ivory">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+
+          <!-- Left: Why Choose Us -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">The Sri Maruthi Promise</span>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-charcoal">
+              Two Decades of Dependable Event Support in Mylapore
+            </h2>
+            <p class="mt-3 text-charcoal-muted text-base leading-relaxed">
+              Located near the historic Mundakanni Amman Koil, families, caterers, and event planners across Chennai count on us for clean inventory and on-time execution.
+            </p>
+
+            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="bg-white rounded-2xl p-5 border border-gold/20 shadow-card">
+                <div class="w-10 h-10 rounded-xl bg-maroon-soft text-maroon flex items-center justify-center mb-3 font-display font-bold text-lg">01</div>
+                <h3 class="font-display font-bold text-lg text-charcoal">21+ Years Heritage</h3>
+                <p class="mt-1.5 text-sm text-charcoal-muted leading-relaxed">
+                  Deeply rooted near Mundakanni Amman Koil, Mylapore, with long-standing relationships across local mandapams and venues.
+                </p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-5 border border-gold/20 shadow-card">
+                <div class="w-10 h-10 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center mb-3 font-display font-bold text-lg">02</div>
+                <h3 class="font-display font-bold text-lg text-charcoal">Hygienic Inventory</h3>
+                <p class="mt-1.5 text-sm text-charcoal-muted leading-relaxed">
+                  Well-maintained catering equipment, spotless crockery units, freshly pressed linens, and sturdy event furniture.
+                </p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-5 border border-gold/20 shadow-card">
+                <div class="w-10 h-10 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center mb-3 font-display font-bold text-lg">03</div>
+                <h3 class="font-display font-bold text-lg text-charcoal">Punctual Setup &amp; Takedown</h3>
+                <p class="mt-1.5 text-sm text-charcoal-muted leading-relaxed">
+                  Our experienced crew handles timely delivery, neat on-site installation, and hassle-free post-event dismantling.
+                </p>
+              </div>
+
+              <div class="bg-white rounded-2xl p-5 border border-gold/20 shadow-card">
+                <div class="w-10 h-10 rounded-xl bg-maroon-soft text-maroon flex items-center justify-center mb-3 font-display font-bold text-lg">04</div>
+                <h3 class="font-display font-bold text-lg text-charcoal">Flexible Packages</h3>
+                <p class="mt-1.5 text-sm text-charcoal-muted leading-relaxed">
+                  Whether it is an intimate 30-guest housewarming or a 1,000-guest wedding reception, we tailor quantities to your needs.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Service Areas Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-maroon text-ivory rounded-3xl p-7 sm:p-8 shadow-xl relative overflow-hidden">
+              <!-- Subtle decorative rings -->
+              <div class="pointer-events-none absolute -bottom-16 -right-16 w-56 h-56 rounded-full border border-gold/20"></div>
+              <div class="pointer-events-none absolute -bottom-8 -right-8 w-40 h-40 rounded-full border border-gold/30"></div>
+
+              <span class="inline-block px-3 py-1 rounded-full bg-gold/20 border border-gold/40 text-gold-light text-xs font-semibold uppercase tracking-wider">
+                Delivery Coverage
+              </span>
+              <h3 class="mt-4 font-display text-2xl sm:text-3xl font-bold text-white">
+                Serving Mylapore &amp; Across Chennai
+              </h3>
+              <p class="mt-2 text-sm text-ivory/80 leading-relaxed">
+                Fast dispatch from our Mylapore warehouse to surrounding neighbourhoods and major marriage halls across Greater Chennai.
+              </p>
+
+              <div class="mt-6 flex flex-wrap gap-2.5">
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Mylapore</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Mandaveli</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Santhome</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Alwarpet</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Luz</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Adyar</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">Pattinapakkam</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-white/10 border border-gold/30 text-sm font-medium text-ivory">RK Salai</span>
+                <span class="px-3.5 py-1.5 rounded-full bg-gold text-charcoal text-sm font-bold">&amp; Across Chennai</span>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-white/15 flex items-center justify-between">
+                <div>
+                  <p class="text-xs uppercase tracking-wider text-gold-light font-semibold">Planning an Event?</p>
+                  <p class="text-sm text-ivory/90 mt-0.5">Reserve tents &amp; furniture early for muhurtham dates.</p>
+                </div>
+                <a href="#contact" class="shrink-0 ml-4 px-4 py-2.5 rounded-xl bg-gold hover:bg-gold-light text-charcoal font-bold text-sm transition-colors">
+                  Book Now
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT & LOCATION SECTION ==================== -->
+    <section id="contact" class="py-16 lg:py-24 bg-white border-t border-gold/15">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Get In Touch</span>
+          <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold text-charcoal">
+            Visit Us in Mylapore or Send an Enquiry
+          </h2>
+          <p class="mt-3 text-charcoal-muted text-base">
+            Have a custom requirement or want to check availability for your event dates? Reach out directly and we will get back promptly.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left: Store Details Card -->
+          <div class="lg:col-span-5 bg-ivory rounded-3xl p-6 sm:p-8 border border-gold/25 space-y-6">
+            <div>
+              <h3 class="font-display text-2xl font-bold text-maroon">Sri Maruthi Enterprises</h3>
+              <p class="text-sm text-charcoal-muted mt-1">Catering, Event Décor, Shamiana &amp; Furniture Rentals</p>
+            </div>
+
+            <div class="space-y-5">
+              <!-- Address -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-white border border-gold/30 text-maroon flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Store Address</p>
+                  <p class="text-sm text-charcoal leading-relaxed mt-1">
+                    No. 36/48 (Old No. 48/36), Paripoorana Vinayagar Koil (PPV Koil) Street,<br />
+                    Near Mundakanni Amman Koil, Mylapore,<br />
+                    Chennai – 600004, Tamil Nadu
+                  </p>
+                </div>
+              </div>
+
+              <!-- Timings -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-white border border-gold/30 text-maroon flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Business Hours</p>
+                  <p class="text-sm text-charcoal font-medium mt-1">Open Daily from 9:00 AM</p>
+                </div>
+              </div>
+
+              <!-- Phone / WhatsApp Placeholder -->
+              <div class="flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-white border border-gold/30 text-maroon flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Phone &amp; WhatsApp</p>
+                  <p class="text-base font-bold text-charcoal mt-1">+91 98400 00000</p>
+                  <p class="text-xs text-charcoal-muted italic mt-0.5">(Placeholder number — replace with official store number)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Direct Send an Enquiry Form -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-gold/25 shadow-card">
+            <h3 class="font-display text-2xl font-bold text-charcoal mb-1">Send an Enquiry</h3>
+            <p class="text-sm text-charcoal-muted mb-6">Fill in your event details and we will call you back with availability and pricing.</p>
+
+            <form id="contactForm" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactName" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-muted mb-1.5">Your Name *</label>
+                  <input id="contactName" type="text" required placeholder="e.g. Karthik Subramanian" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 focus:border-maroon focus:bg-white outline-none text-sm transition-all" />
+                </div>
+                <div>
+                  <label for="contactPhone" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-muted mb-1.5">Phone / WhatsApp *</label>
+                  <input id="contactPhone" type="tel" required placeholder="e.g. 98400 00000" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 focus:border-maroon focus:bg-white outline-none text-sm transition-all" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="contactEventType" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-muted mb-1.5">Event Type</label>
+                  <select id="contactEventType" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 focus:border-maroon focus:bg-white outline-none text-sm transition-all">
+                    <option value="Wedding / Reception">Wedding / Reception</option>
+                    <option value="Housewarming & Family Function">Housewarming &amp; Family Function</option>
+                    <option value="Corporate Event">Corporate Event</option>
+                    <option value="Birthday Party">Birthday Party</option>
+                    <option value="Other Event">Other Event</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="contactDate" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-muted mb-1.5">Tentative Event Date</label>
+                  <input id="contactDate" type="date" class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 focus:border-maroon focus:bg-white outline-none text-sm transition-all" />
+                </div>
+              </div>
+
+              <div>
+                <label for="contactMessage" class="block text-xs font-semibold uppercase tracking-wider text-charcoal-muted mb-1.5">Rental Requirements &amp; Venue Area *</label>
+                <textarea id="contactMessage" rows="3" required placeholder="Tell us about your venue in Chennai, guest count, and items needed (e.g. Arabian tent, catering tables, bar chairs)..." class="w-full px-4 py-3 rounded-xl bg-ivory border border-gold/30 focus:border-maroon focus:bg-white outline-none text-sm transition-all resize-none"></textarea>
+              </div>
+
+              <div id="contactFormError" class="hidden text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5"></div>
+
+              <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-maroon hover:bg-maroon-dark text-white px-8 py-3.5 rounded-xl font-semibold text-sm shadow-md hover:shadow-lg transition-all cursor-pointer">
+                Submit Enquiry
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Contact Form Success Message -->
+            <div id="contactFormSuccess" class="hidden mt-4 p-5 rounded-2xl bg-green-50 border border-green-200 text-green-900">
+              <div class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-green-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <div>
+                  <h4 class="font-display font-bold text-lg">Thank you! Your enquiry has been received.</h4>
+                  <p id="contactSuccessDetail" class="text-sm text-green-800 mt-1"></p>
+                  <button type="button" onclick="resetContactForm()" class="mt-3 text-xs font-semibold underline text-green-800 hover:text-green-950 cursor-pointer">
+                    Send another enquiry
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-charcoal text-ivory/80 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-display text-2xl font-bold text-white">Sri Maruthi Enterprises</span>
+          <p class="text-sm text-ivory/65 mt-1">PPV Koil Street, Near Mundakanni Amman Koil, Mylapore, Chennai – 600004</p>
+        </div>
+        <div class="flex flex-wrap gap-5 text-sm">
+          <a href="#services" class="hover:text-gold-light transition-colors">Services</a>
+          <a href="#catalogue" class="hover:text-gold-light transition-colors">Catalogue</a>
+          <a href="#occasions" class="hover:text-gold-light transition-colors">Occasions</a>
+          <a href="#why-us" class="hover:text-gold-light transition-colors">Why Us</a>
+          <a href="#contact" class="hover:text-gold-light transition-colors">Contact</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ivory/55">
+        <p>&copy; <span id="currentYear"></span> Sri Maruthi Enterprises, Mylapore. All rights reserved.</p>
+        <p>Catering Equipment • Shamiana &amp; Arabian Tents • Furniture &amp; Event Décor</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== SLIDE-OVER QUOTE BUILDER DRAWER ==================== -->
+  <div id="quoteDrawerOverlay" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <!-- Backdrop -->
+    <div id="quoteDrawerBackdrop" class="absolute inset-0 bg-charcoal/50 backdrop-blur-xs transition-opacity" onclick="closeQuoteDrawer()"></div>
+
+    <!-- Drawer Panel -->
+    <aside id="quoteDrawerPanel" class="drawer-panel translate-x-full absolute right-0 top-0 bottom-0 w-full max-w-md bg-ivory shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="px-6 py-5 bg-maroon text-white flex items-center justify-between shrink-0">
+        <div>
+          <h2 class="font-display text-xl font-bold">Your Quote List</h2>
+          <p class="text-xs text-gold-light mt-0.5">Sri Maruthi Enterprises, Mylapore</p>
+        </div>
+        <button type="button" onclick="closeQuoteDrawer()" class="p-2 rounded-xl hover:bg-white/10 transition-colors cursor-pointer" aria-label="Close Quote Drawer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Scrollable Body -->
+      <div class="flex-1 overflow-y-auto p-6 space-y-6">
+
+        <!-- Selected Items List -->
+        <div id="quoteItemsContainer" class="space-y-3">
+          <!-- Populated dynamically by JS -->
+        </div>
+
+        <!-- Empty Quote State -->
+        <div id="quoteEmptyState" class="text-center py-10 bg-white rounded-2xl border border-gold/20 px-4">
+          <div class="w-12 h-12 mx-auto rounded-full bg-gold-soft text-gold-dark flex items-center justify-center mb-3">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2"/>
+            </svg>
+          </div>
+          <p class="font-display font-bold text-charcoal">Your quote list is empty</p>
+          <p class="text-xs text-charcoal-muted mt-1">Browse the Rental Catalogue or add an Occasion Starter Bundle to get started.</p>
+          <button type="button" onclick="closeQuoteDrawer(); document.getElementById('catalogue').scrollIntoView({behavior:'smooth'});" class="mt-4 px-4 py-2 rounded-xl bg-maroon text-white text-xs font-semibold hover:bg-maroon-dark transition-colors cursor-pointer">
+            Explore Catalogue
+          </button>
+        </div>
+
+        <!-- Summary Totals Box -->
+        <div id="quoteSummaryBox" class="hidden bg-white rounded-2xl p-4 border border-gold/30 space-y-2">
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-charcoal-muted">Estimated Priced Items Total</span>
+            <span id="quoteEstimatedTotal" class="font-display font-bold text-lg text-maroon">₹0</span>
+          </div>
+          <div id="quoteCustomCountRow" class="hidden flex items-center justify-between text-xs text-charcoal-muted pt-1 border-t border-gold/15">
+            <span>Custom-Quote Setups Included</span>
+            <span id="quoteCustomCount" class="font-semibold text-gold-dark">0 items</span>
+          </div>
+          <p class="text-[11px] text-charcoal-muted pt-1">
+            * Indicative estimate based on starting unit rates. Final quote confirmed after venue &amp; date review.
+          </p>
+        </div>
+
+        <!-- Mini Booking Enquiry Form inside Drawer -->
+        <div id="drawerFormWrapper" class="hidden bg-white rounded-2xl p-5 border border-gold/25">
+          <h3 class="font-display font-bold text-base text-charcoal mb-3">Generate WhatsApp Quote Enquiry</h3>
+          <form id="drawerEnquiryForm" class="space-y-3" novalidate>
+            <div>
+              <label for="drawerName" class="block text-xs font-semibold text-charcoal-muted mb-1">Full Name *</label>
+              <input id="drawerName" type="text" required placeholder="Your Name" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-gold/30 focus:border-maroon outline-none text-sm" />
+            </div>
+            <div>
+              <label for="drawerPhone" class="block text-xs font-semibold text-charcoal-muted mb-1">Phone / WhatsApp *</label>
+              <input id="drawerPhone" type="tel" required placeholder="+91 98400 00000" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-gold/30 focus:border-maroon outline-none text-sm" />
+            </div>
+            <div class="grid grid-cols-2 gap-3">
+              <div>
+                <label for="drawerEventType" class="block text-xs font-semibold text-charcoal-muted mb-1">Event Type</label>
+                <select id="drawerEventType" class="w-full px-3 py-2.5 rounded-xl bg-ivory border border-gold/30 focus:border-maroon outline-none text-xs sm:text-sm">
+                  <option value="Wedding">Wedding</option>
+                  <option value="Reception">Reception</option>
+                  <option value="Corporate Event">Corporate Event</option>
+                  <option value="Housewarming & Family Function">Housewarming &amp; Family Function</option>
+                  <option value="Birthday Party">Birthday Party</option>
+                </select>
+              </div>
+              <div>
+                <label for="drawerDate" class="block text-xs font-semibold text-charcoal-muted mb-1">Event Date *</label>
+                <input id="drawerDate" type="date" required class="w-full px-3 py-2.5 rounded-xl bg-ivory border border-gold/30 focus:border-maroon outline-none text-xs sm:text-sm" />
+              </div>
+            </div>
+            <div>
+              <label for="drawerVenue" class="block text-xs font-semibold text-charcoal-muted mb-1">Venue Area in Chennai *</label>
+              <input id="drawerVenue" type="text" required placeholder="e.g. Mylapore, Alwarpet, Adyar" class="w-full px-3.5 py-2.5 rounded-xl bg-ivory border border-gold/30 focus:border-maroon outline-none text-sm" />
+            </div>
+
+            <div id="drawerFormError" class="hidden text-xs text-red-700 bg-red-50 border border-red-200 rounded-lg px-3 py-2"></div>
+
+            <button type="submit" class="w-full bg-maroon hover:bg-maroon-dark text-white py-3 rounded-xl font-semibold text-sm shadow-sm transition-colors cursor-pointer">
+              Prepare Quote Summary
+            </button>
+          </form>
+        </div>
+
+        <!-- Drawer Submission Confirmation & Copyable WhatsApp Message -->
+        <div id="drawerConfirmationBox" class="hidden bg-green-50 border border-green-200 rounded-2xl p-5 space-y-3">
+          <div class="flex items-center gap-2 text-green-800">
+            <svg class="w-5 h-5 text-green-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+            </svg>
+            <h3 class="font-display font-bold text-base">Quote Enquiry Ready!</h3>
+          </div>
+          <p class="text-xs text-green-800">
+            Copy this formatted message and send it via WhatsApp to Sri Maruthi Enterprises (+91 98400 00000):
+          </p>
+          <textarea id="whatsappPreviewText" readonly rows="8" class="w-full p-3 rounded-xl bg-white border border-green-200 text-xs font-mono text-charcoal leading-relaxed focus:outline-none"></textarea>
+          <div class="flex gap-2.5">
+            <button type="button" onclick="copyWhatsAppMessage()" class="flex-1 bg-maroon hover:bg-maroon-dark text-white py-2.5 px-4 rounded-xl text-xs font-semibold transition-colors cursor-pointer">
+              Copy Message
+            </button>
+            <button type="button" onclick="editDrawerEnquiry()" class="px-4 py-2.5 rounded-xl border border-green-300 text-green-900 text-xs font-semibold hover:bg-green-100 transition-colors cursor-pointer">
+              Edit
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastContainer" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 hidden">
+    <div id="toastMessage" class="toast-animate bg-charcoal text-white px-5 py-3 rounded-full shadow-xl text-sm font-medium flex items-center gap-2.5 border border-gold/40">
+      <span class="w-2 h-2 rounded-full bg-gold"></span>
+      <span id="toastText">Item added to Quote List</span>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT APPLICATION LOGIC ==================== -->
+  <script>
+    // =========================================================================
+    // 1. RENTAL CATALOGUE DATA
+    // =========================================================================
+    const RENTAL_ITEMS = [
+      {
+        id: 'arabian-tent',
+        name: 'Arabian Tent Setup',
+        category: 'Tents & Shamiana',
+        price: null,
+        priceLabel: 'Custom Quote',
+        description: 'Outdoor luxury Arabian tent with pleated drapes, warm lighting & floor cushions.'
+      },
+      {
+        id: 'traditional-shamiana',
+        name: 'Traditional Shamiana & Pandal',
+        category: 'Tents & Shamiana',
+        price: null,
+        priceLabel: 'Custom Quote',
+        description: 'Weather-ready festive canopy ideal for weddings, homams & home functions.'
+      },
+      {
+        id: 'catering-package',
+        name: 'Catering Equipment Package',
+        category: 'Catering & Kitchen',
+        price: null,
+        priceLabel: 'Custom Quote',
+        description: 'Complete buffet tables, linens, serving counters & commercial kitchen essentials.'
+      },
+      {
+        id: 'wedding-decor',
+        name: 'Wedding & Stage Décor Setup',
+        category: 'Event Décor',
+        price: null,
+        priceLabel: 'Custom Quote',
+        description: 'Bespoke floral backdrops, traditional aisle décor, centrepieces & stage lighting.'
+      },
+      {
+        id: 'kitchen-cabinet',
+        name: 'Kitchen Cabinet on Rent',
+        category: 'Catering & Kitchen',
+        price: 500,
+        priceLabel: '₹500 / unit onwards',
+        description: 'Sturdy hygienic storage cabinet for back-of-house catering & prep areas.'
+      },
+      {
+        id: 'crockery-unit',
+        name: 'Crockery Unit on Rent',
+        category: 'Catering & Kitchen',
+        price: 500,
+        priceLabel: '₹500 / unit onwards',
+        description: 'Clean display & service unit for neatly organising plates, bowls, and glassware.'
+      },
+      {
+        id: 'kitchen-trolley',
+        name: 'Kitchen Trolley on Rent',
+        category: 'Catering & Kitchen',
+        price: 400,
+        priceLabel: '₹400 / unit onwards',
+        description: 'Smooth-rolling stainless utility trolley for effortless food transport & clearing.'
+      },
+      {
+        id: 'kitchen-rack',
+        name: 'Kitchen Rack on Rent',
+        category: 'Catering & Kitchen',
+        price: 300,
+        priceLabel: '₹300 / unit onwards',
+        description: 'Multi-tier heavy-duty rack for vessels, trays, and catering supplies.'
+      },
+      {
+        id: 'bar-set',
+        name: 'Bar Set on Rent',
+        category: 'Furniture & Bar',
+        price: 1500,
+        priceLabel: '₹1,500 / unit onwards',
+        description: 'Complete stylish beverage & mocktail counter setup for receptions and parties.'
+      },
+      {
+        id: 'bar-cabinet',
+        name: 'Bar Cabinet on Rent',
+        category: 'Furniture & Bar',
+        price: 800,
+        priceLabel: '₹800 / unit onwards',
+        description: 'Dedicated back-bar cabinet for glasses, mixers, and chilled beverage prep.'
+      },
+      {
+        id: 'wine-rack',
+        name: 'Wine Rack on Rent',
+        category: 'Furniture & Bar',
+        price: 500,
+        priceLabel: '₹500 / unit onwards',
+        description: 'Elegant bottle display rack suited for cocktail evenings & corporate mixers.'
+      },
+      {
+        id: 'bar-chair',
+        name: 'Bar Chair on Rent',
+        category: 'Furniture & Bar',
+        price: 300,
+        priceLabel: '₹300 / unit onwards',
+        description: 'Comfortable high-back bar chair with footrest for lounge & counter seating.'
+      },
+      {
+        id: 'bar-stool',
+        name: 'Bar Stool on Rent',
+        category: 'Furniture & Bar',
+        price: 300,
+        priceLabel: '₹300 / unit onwards',
+        description: 'Sleek, space-saving bar stool ideal for cocktail tables and reception corners.'
+      },
+      {
+        id: 'bar-table',
+        name: 'Bar Table on Rent',
+        category: 'Furniture & Bar',
+        price: 300,
+        priceLabel: '₹300 / unit onwards',
+        description: 'High cocktail standing table for mingling guests at receptions & corporate events.'
+      }
+    ];
+
+    const CATEGORIES = ['All', 'Tents & Shamiana', 'Catering & Kitchen', 'Furniture & Bar', 'Event Décor'];
+
+    // =========================================================================
+    // 2. OCCASIONS STARTER BUNDLES DATA
+    // =========================================================================
+    const OCCASIONS = [
+      {
+        id: 'weddings',
+        label: 'Weddings & Receptions',
+        title: 'Grand South Indian Weddings & Receptions',
+        summary: 'Everything required for muhurtham mornings, evening receptions, and seamless banana-leaf or buffet dining setups.',
+        checklist: [
+          'Traditional Shamiana & Pandal or Arabian Tent for outdoor lawns',
+          'Wedding & Stage Décor with floral backdrops and aisle lighting',
+          'Full Catering Equipment Package + Crockery Units & Trolleys',
+          'Cocktail Bar Set & High Tables for evening reception hospitality'
+        ],
+        bundleItems: [
+          { id: 'traditional-shamiana', qty: 1 },
+          { id: 'wedding-decor', qty: 1 },
+          { id: 'catering-package', qty: 1 },
+          { id: 'crockery-unit', qty: 2 },
+          { id: 'kitchen-trolley', qty: 2 }
+        ]
+      },
+      {
+        id: 'family',
+        label: 'Family & Temple Functions',
+        title: 'Housewarmings, Seemantham & Temple Functions',
+        summary: 'Clean, punctual home-friendly canopies and compact catering gear designed for Mylapore streets and apartment terraces.',
+        checklist: [
+          'Weather-ready Traditional Shamiana & Pandal setup',
+          'Kitchen Cabinet & Kitchen Racks for neat home-catering prep',
+          'Crockery Unit & Serving Trolley for smooth guest hospitality',
+          'Optional festive entrance & backdrop décor'
+        ],
+        bundleItems: [
+          { id: 'traditional-shamiana', qty: 1 },
+          { id: 'kitchen-cabinet', qty: 1 },
+          { id: 'kitchen-rack', qty: 2 },
+          { id: 'crockery-unit', qty: 1 }
+        ]
+      },
+      {
+        id: 'corporate',
+        label: 'Corporate Events',
+        title: 'Conferences, Product Launches & Annual Mixers',
+        summary: 'Polished outdoor Arabian tents, branding-ready installations, and modern cocktail furniture for professional gatherings.',
+        checklist: [
+          'Arabian Tent Setup with clean white drapes & ambient lighting',
+          'Bar Tables & Bar Stools for networking zones',
+          'Catering Equipment Package & Kitchen Trolleys for refreshments',
+          'Custom stage & corporate branding décor'
+        ],
+        bundleItems: [
+          { id: 'arabian-tent', qty: 1 },
+          { id: 'bar-table', qty: 6 },
+          { id: 'bar-stool', qty: 12 },
+          { id: 'catering-package', qty: 1 }
+        ]
+      },
+      {
+        id: 'parties',
+        label: 'Private Parties',
+        title: 'Birthday Celebrations & Terrace Soirées',
+        summary: 'Turn any terrace, lawn, or hall into a lively celebration space with our bar counters, seating, and themed décor.',
+        checklist: [
+          'Complete Bar Set, Bar Cabinet & Wine Rack',
+          'Bar Chairs & Cocktail Tables for relaxed lounge seating',
+          'Event Décor Setup tailored to birthday or anniversary themes',
+          'Crockery Unit & Kitchen Trolley for easy snack service'
+        ],
+        bundleItems: [
+          { id: 'bar-set', qty: 1 },
+          { id: 'bar-cabinet', qty: 1 },
+          { id: 'bar-chair', qty: 6 },
+          { id: 'bar-table', qty: 3 }
+        ]
+      }
+    ];
+
+    // =========================================================================
+    // 3. APPLICATION STATE
+    // =========================================================================
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let activeOccasionId = 'weddings';
+    // Map of itemId -> quantity
+    const quoteCart = {};
+    let toastTimeout = null;
+
+    // =========================================================================
+    // 4. HELPER UTILITIES
+    // =========================================================================
+    function formatINR(amount) {
+      return '₹' + Number(amount).toLocaleString('en-IN');
+    }
+
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const textEl = document.getElementById('toastText');
+      textEl.textContent = message;
+      container.classList.remove('hidden');
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        container.classList.add('hidden');
+      }, 2800);
+    }
+
+    function getCategoryIconSVG(category) {
+      switch (category) {
+        case 'Tents & Shamiana':
+          return `<svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" s
